@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio | Shubham</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="bg-canvas"></canvas>
+
+<div id="lightbox" onclick="closeLightbox()">
+  <img src="profile.jpg" alt="My Photo"/>
+</div>
+
+<nav>
+  <a href="#" onclick="showSection('home')">HOME</a>
+  <a href="#" onclick="showSection('about')">ABOUT</a>
+  <a href="#" onclick="showSection('skills')">SKILLS</a>
+  <a href="#" onclick="showSection('projects')">PROJECTS</a>
+  <a href="#" id="contact-tab" onclick="showSection('contact')">CONTACT ME</a>
+</nav>
+
+<section id="home" class="active">
+  <div class="home-content">
+    <div class="home-text">
+      <div class="subtitle">Hello, I'm</div>
+      <h1>Shubham Ambhore</h1>
+      <p class="tagline">
+      A motivated Computer Engineering student at MIT Academy of Engineering (MITAOE),
+with a strong interest in software development, web technologies, and IoT systems.
+Passionate about building practical solutions and continuously improving technical skills
+to create impactful real-world applications.
+      </p>
+      <div class="branch-badge">
+        Student &nbsp;·&nbsp; FY &nbsp;·&nbsp; MITAOE &nbsp;·&nbsp; Computer Engineering
+      </div>
+    </div>
+    <div class="home-image-wrap">
+      <img src="profile.jpg" alt="My Photo" onclick="openLightbox()" title="Click to enlarge" />
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <div class="about-grid">
+    <div class="info-card">
+      <h3>Personal Info</h3>
+      <p>
+        <strong style="color:#ddd">Name:</strong> Shubham<br><br>
+        <strong style="color:#ddd">Date of Birth:</strong> 19 / 10 / 2006<br><br>
+        <strong style="color:#ddd">Location:</strong> Pune, Maharashtra, India
+      </p>
+    </div>
+    <div class="info-card">
+      <h3>Education</h3>
+      <p>
+        <strong style="color:#ddd">Degree:</strong> B.tech. Computer Engineering<br><br>
+        <strong style="color:#ddd">Year:</strong> First Year (FY)<br><br>
+        <strong style="color:#ddd">College:</strong> MITAOE, Alandi, Pune<br><br>
+        <strong style="color:var(--neon-green)">Track: IOT</strong>
+      </p>
+    </div>
+    <div class="info-card">
+      <h3> Interests</h3>
+      <p>
+         IOt <br>
+         Programming &amp; Development<br>
+         🤖 Embedded Systems<br>
+         Web Development<br>
+         Wireless Communication
+      </p>
+    </div>
+    <div class="info-card">
+      <h3>Goals</h3>
+      <p>
+        My goal is to become a skilled software engineer with strong programming
+and problem-solving abilities, and to develop innovative solutions that
+solve real-world problems.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">Skills</h2>
+  <div class="sub-tabs">
+    <div class="sub-tab active" onclick="showSubTab(event,'programming')">PROGRAMMING</div>
+    <div class="sub-tab" onclick="showSubTab(event,'web')">WEB</div>
+    <div class="sub-tab" onclick="showSubTab(event,'tools')">TOOLS &amp; TECH</div>
+  </div>
+
+  <div class="sub-content active" id="tab-programming">
+    <div class="skill-bars">
+      <div class="skill-item">
+        <div class="label"><span>C Language</span><span>80%</span></div>
+        <div class="skill-bar"><div class="skill-fill fill-c"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="label"><span>C++ (CPP)</span><span>65%</span></div>
+        <div class="skill-bar"><div class="skill-fill fill-cpp"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="label"><span>Python</span><span>78%</span></div>
+        <div class="skill-bar"><div class="skill-fill fill-python"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sub-content" id="tab-web">
+    <div class="skill-bars">
+      <div class="skill-item">
+        <div class="label"><span>HTML</span><span>75%</span></div>
+        <div class="skill-bar"><div class="skill-fill fill-html"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sub-content" id="tab-tools">
+    <div class="skill-bars">
+      <div class="skill-item">
+        <div class="label"><span>Arduino /  Platforms</span><span>55%</span></div>
+        <div class="skill-bar">
+          <div class="skill-fill" style="width:55%;background:linear-gradient(90deg,#00b4d8,#90e0ef)"></div>
+        </div>
+      </div>
+      <div class="skill-item">
+        <div class="label"><span>VS Code</span><span>80%</span></div>
+        <div class="skill-bar">
+          <div class="skill-fill" style="width:80%;background:linear-gradient(90deg,#0078d4,#54a6ff)"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">Projects</h2>
+  <div class="projects-grid">
+    <div class="project-card">
+      <h3>Automatic Car Seat Belt Alarm System</h3>
+      <p>
+        An IoT-based safety system that detects whether the car seat belt is
+        fastened after ignition.
+      </p>
+      <div>
+        <span class="project-tag tag-iot">IoT</span>
+        <span class="project-tag tag-c">C Language</span>
+        <span class="project-tag tag-emb">Embedded Systems</span>
+      </div>
+      <div class="semester-badge">1st SEMESTER DEE SUBJECT</div>
+    </div>
+    <div class="project-card">
+      <h3>Weather Monitoring System</h3>
+      <p> The project gives real time data of tempreture ,humidity and air quality of enviorment</p>
+      <div>
+        <span class="project-tag tag-iot">IoT</span>
+        <span class="project-tag tag-py">Python</span>
+        <span class="project-tag tag-emb">Sensors</span>
+      </div>
+      <div class="semester-badge">2ND SEMESTER · IOT TRACK</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">Contact Me</h2>
+  <div class="contact-form">
+    <input type="text" placeholder="Your Name" />
+    <input type="email" placeholder="Your Email" />
+    <input type="text" placeholder="Subject" />
+    <textarea placeholder="Your Message..."></textarea>
+    <button class="btn-submit" onclick="handleSubmit()">SEND MESSAGE →</button>
+  </div>
+  <ul class="contact-info-list">
+    <li>shubham983454@gmail.com</li>
+    <li>+91 9834545757</li>
+    <li>Pune, Maharashtra, India</li>
+  </ul>
+</section>
+
+<footer>
+  &copy; 2025 Shubham &nbsp;·&nbsp; Computer Engineering FY &nbsp;·&nbsp; Made with ❤️
+</footer>
+
+<script>
+  function showSection(id) {
+    document.querySelectorAll('section').forEach(s => s.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+  }
+
+  function showSubTab(e, id) {
+    document.querySelectorAll('.sub-tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.sub-content').forEach(c => c.classList.remove('active'));
+    e.target.classList.add('active');
+    document.getElementById('tab-' + id).classList.add('active');
+  }
+
+  function openLightbox()  { document.getElementById('lightbox').classList.add('open'); }
+  function closeLightbox() { document.getElementById('lightbox').classList.remove('open'); }
+
+  function handleSubmit() {
+    alert('Message sent! Thank you for reaching out!');
+  }
+
+  (function () {
+    const canvas = document.getElementById('bg-canvas');
+    const ctx = canvas.getContext('2d');
+    let W, H;
+    function resize() {
+      W = canvas.width  = window.innerWidth;
+      H = canvas.height = window.innerHeight;
+    }
+    resize();
+    window.addEventListener('resize', resize);
+    const COLORS = ['#00f5ff','#ff006e','#39ff14','#ffff00','#ff6a00','#bf00ff','#ffffff'];
+    const particles = Array.from({ length: 65 }, () => ({
+      x: Math.random() * 2000,
+      y: Math.random() * 1200,
+      r: Math.random() * 1.8 + 0.3,
+      vx: (Math.random() - 0.5) * 0.5,
+      vy: (Math.random() - 0.5) * 0.5,
+      color: COLORS[Math.floor(Math.random() * COLORS.length)],
+      alpha: Math.random() * 0.5 + 0.1
+    }));
+    function draw() {
+      ctx.clearRect(0, 0, W, H);
+      particles.forEach(p => {
+        p.x += p.vx; p.y += p.vy;
+        if (p.x < 0) p.x = W; if (p.x > W) p.x = 0;
+        if (p.y < 0) p.y = H; if (p.y > H) p.y = 0;
+        ctx.save();
+        ctx.globalAlpha = p.alpha;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = p.color;
+        ctx.shadowColor = p.color;
+        ctx.shadowBlur = 9;
+        ctx.fill();
+        ctx.restore();
+      });
+      requestAnimationFrame(draw);
+    }
+    draw();
+  })();
+</script>
+</body>
+</html>
